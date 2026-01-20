@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+crewai
+serpapi
+google-search-results
+requestscl
+httpx
